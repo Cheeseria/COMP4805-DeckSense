@@ -7,10 +7,9 @@ venv/
 env/
 
 # Project caches (specific to a run, not source code)
-cache/
-*.md
 *json
 !README.md
+!cache/*.md
 
 # IDE / OS
 .vscode/
